@@ -1,0 +1,6 @@
+{
+  "name": "Spanish Past Tenses Millionaire Quiz",
+  "description": "Interactive Who Wants to Be a Millionaire Spanish Past Tenses quiz with Armenian translations and detailed explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

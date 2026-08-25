@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Armenian', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #0c0032;
+    color: #ffffff;
+  }
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-armenian {
+  font-family: 'Noto Sans Armenian', sans-serif;
+}
+
+/* Vibrant Palette Studio Background & Accents */
+.vibrant-bg {
+  background: radial-gradient(circle at 50% 25%, #190061 0%, #0c0032 60%, #06001a 100%);
+}
+
+.vibrant-panel {
+  background-color: #190061;
+  border-color: #5d3fd3;
+}
+
+.vibrant-purple-glow {
+  box-shadow: 0 0 20px rgba(93, 63, 211, 0.45);
+}
+
+.vibrant-gold-glow {
+  box-shadow: 0 0 20px rgba(242, 169, 0, 0.45), inset 0 0 10px rgba(242, 169, 0, 0.2);
+}
+
+.vibrant-green-glow {
+  box-shadow: 0 0 25px rgba(34, 197, 94, 0.55), inset 0 0 12px rgba(34, 197, 94, 0.25);
+}
+
+.vibrant-red-glow {
+  box-shadow: 0 0 25px rgba(239, 68, 68, 0.55), inset 0 0 12px rgba(239, 68, 68, 0.25);
+}
+
+@keyframes pulseVibrantGold {
+  0%, 100% {
+    border-color: #f2a900;
+    box-shadow: 0 0 15px rgba(242, 169, 0, 0.4);
+  }
+  50% {
+    border-color: #ffd000;
+    box-shadow: 0 0 28px rgba(242, 169, 0, 0.75);
+  }
+}
+
+.animate-vibrant-gold {
+  animation: pulseVibrantGold 2s infinite;
+}
+
+/* Custom Scrollbar for ladder */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #0c0032;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #5d3fd3;
+  border-radius: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #f2a900;
+}
+
+
